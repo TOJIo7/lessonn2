@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+    color: white;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    align-items: center;
+    background-color: #9DC82C;
+    height: 80px;
+}
+section{
+    width: 90%;
+    margin: auto;
+    background-color: aqua;
+    height: 70vh;
+    margin-bottom: 70px;
+    margin-top: 40px;
+}
+.top{
+    height: 40px;width: 150px;
+    border: 1px solid white;
+    display: flex;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+nav{
+    display: flex;
+    gap: 50px;
+}
+.tp{
+    border: none;
+}
+.head{
+    width: 100%;
+    background-color: #9DC82C;
+}
+main{
+    width: 100%;
+    height: 80vh;
+    background-color: #E8E8E8;
+}
+.main{
+    width: 90%;
+    height: 80vh;
+    margin: auto;
+    display: flex;
+}
+.left{
+    font-size: 30px;
+    align-content: center;
+    width: 50%;
+    height: 80vh;
+}
+.right{
+    position: relative;
+    width: 50%;
+    height: 80vh;
+}
+.o{
+    border-right: 1px solid rgb(119, 49, 49);
+    padding-right: 10px;
+    margin-right: 10px;
+}
+fieldset{
+    position: relative;
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+    margin-top: 30px;
+    height: 30px;
+    font-size: 20px;
+    background-color: #E8E8E8;
+}
+.ss{
+    margin-left:75%;
+}
+input{
+    font-size: 20px;
+    border-radius: 10px;
+    height: 40px;
+    width: 50%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+}
+.div{
+    padding: 10px;
+    top: 40px;
+    left: 450px;
+    position: absolute;
+    width: 150px;
+    height: 90px;
+    border-radius: 10px;
+    background-color: lightgray;
+}
+.dv{
+    color: white;
+    font-size: 20px;
+    text-align: start;
+    border-radius: 10px;
+    padding: 40px;
+    margin-left: 150px;
+    width: 400px;
+    height: 400px;
+    background-color:rgb(214, 211, 211);
+}
+.fr{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-top: 20px;
+}
+.ps{
+    position: absolute;
+    top: 350px;
+    left: 0px;
+}
+.pos{
+    position: absolute;
+    top: 640px;
+    left: 90px;
+}
+.pas{
+    position: absolute;
+    top: 750px;
+    left: 460px;
+}
+.sc1{
+    background-color: white;
+    text-align: center;
+}
+.fr1{
+    margin-top: 10px;
+    gap: 40px;
+    font-size: 20px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.siy{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    display: flex;
+    border-radius: 10px;
+}
+.box {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.boxs{
+    text-align: start   ;
+    width: 23%;
+    height: 410px;
+    font-size: 20px;
+}
+.box1{
+    background-color: lightgray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 300px;
+}
+h4{
+    margin-bottom: 10px;
+}
+.sc1{
+    height: 110vh;
+}
+.sc2{
+    display: grid;
+    grid-template: repeat(2,330px) / repeat(4, 450px 380px 380px) ;
+    gap: 20px;
+}
+.s1{
+    background-color: #9DC82C;
+    grid-column: 1/3;
+}
+.s2{
+    background-color: rgb(10, 70, 70);
+}
+.s3{
+    background-color: blue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 600px) {
+    header{
+        width: 100%;
+        gap: 20px;
+    }
+    nav{
+        display: none;
+    }
+    main{
+        width: 100%;
+        flex-direction: column;
+    }
+    .main{
+        flex-direction: column;
+        width: 100%;
+    }
+    .left{
+        text-align: center;
+        font-size: 15px;
+        width: 100%;
+    }
+    .left h1,p{
+        margin: 10px 0px;
+
+    }
+    .right{
+        margin-top: 20px;
+        width: 100%;
+    }
+    .ss{
+        display: none;
+    }
+    .dv{
+        font-size: 16px;
+        margin-left: 0px;
+        width: 70%;
+        margin: auto;
+    }
+    fieldset{
+        display: flex;
+        align-items: center;
+        width: 90%;
+        margin: auto;
+        font-size: 13px;
+    }
+    .pos,.pas{
+        display: none;
+    }
+    .dn{
+        display: none;
+    }
+    .ps{
+        top: 150px;
+        width: 100%;
+        left: 25px;
+    }
+    .sc1{
+        margin-top: 100px;
+        width: 100%;
+    }
+    .fr1{
+        font-size: 20px;
+       overflow: scroll;
+    }
+    .box{
+         font-size: 18px;
+        flex-direction: column;
+    }
+    .boxs{
+        text-align: center;
+        flex-wrap: wrap;
+        width: 100%;
+        font-size: 20px;
+    }
+    .box1{
+    }
+}
